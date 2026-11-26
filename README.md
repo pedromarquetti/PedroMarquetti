@@ -3,7 +3,7 @@
 An analytical problem-solver transitioning from Biomedicine to Information Technology. With hands-on professional experience in ERP support, database maintenance (PostgreSQL), and Linux/Windows server administration, I build efficient backend systems, automated tools, and terminal interfaces.
 
 **Connect with me:** 
-[LinkedIn](https://www.linkedin.com/in/pedro-h-l-m/) | pedro.marquettti@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pedro-h-l-m/) | pedro.marquettti@gmail.com | [My Website](https://phlm.dev.br)
 
 ---
 
